@@ -1,0 +1,20 @@
+{"vehicle_id": 1262, "road": "Bole Road", "vehicle_type": "Car", "speed": 25, "lane": 2, "timestamp": "2026-08-25 11:04:35"}
+{"vehicle_id": 8128, "road": "Sarbet", "vehicle_type": "Motorcycle", "speed": 32, "lane": 2, "timestamp": "2026-08-25 11:04:37"}
+{"vehicle_id": 2911, "road": "Sarbet", "vehicle_type": "Motorcycle", "speed": 53, "lane": 3, "timestamp": "2026-08-25 11:04:39"}
+{"vehicle_id": 9255, "road": "CMC", "vehicle_type": "Motorcycle", "speed": 84, "lane": 3, "timestamp": "2026-08-25 11:04:41"}
+{"vehicle_id": 7985, "road": "Piassa", "vehicle_type": "Car", "speed": 74, "lane": 3, "timestamp": "2026-08-25 11:04:43"}
+{"vehicle_id": 1918, "road": "Piassa", "vehicle_type": "Bus", "speed": 84, "lane": 2, "timestamp": "2026-08-25 11:04:45"}
+{"vehicle_id": 4246, "road": "Sarbet", "vehicle_type": "Bus", "speed": 65, "lane": 1, "timestamp": "2026-08-25 11:04:47"}
+{"vehicle_id": 8435, "road": "CMC", "vehicle_type": "Bus", "speed": 107, "lane": 4, "timestamp": "2026-08-25 11:04:49"}
+{"vehicle_id": 1276, "road": "CMC", "vehicle_type": "Motorcycle", "speed": 59, "lane": 2, "timestamp": "2026-08-25 11:04:51"}
+{"vehicle_id": 1388, "road": "CMC", "vehicle_type": "Motorcycle", "speed": 27, "lane": 3, "timestamp": "2026-08-25 11:04:53"}
+{"vehicle_id": 2813, "road": "CMC", "vehicle_type": "Truck", "speed": 72, "lane": 3, "timestamp": "2026-08-25 11:04:55"}
+{"vehicle_id": 1235, "road": "CMC", "vehicle_type": "Motorcycle", "speed": 90, "lane": 2, "timestamp": "2026-08-25 11:04:57"}
+{"vehicle_id": 8283, "road": "Sarbet", "vehicle_type": "Truck", "speed": 56, "lane": 4, "timestamp": "2026-08-25 11:04:59"}
+{"vehicle_id": 7333, "road": "Bole Road", "vehicle_type": "Car", "speed": 79, "lane": 1, "timestamp": "2026-08-25 11:05:01"}
+{"vehicle_id": 6428, "road": "Megenagna", "vehicle_type": "Bus", "speed": 71, "lane": 3, "timestamp": "2026-08-25 11:05:03"}
+{"vehicle_id": 5434, "road": "Bole Road", "vehicle_type": "Car", "speed": 32, "lane": 4, "timestamp": "2026-08-25 11:05:05"}
+{"vehicle_id": 6598, "road": "Megenagna", "vehicle_type": "Motorcycle", "speed": 50, "lane": 3, "timestamp": "2026-08-25 11:05:07"}
+{"vehicle_id": 3127, "road": "Bole Road", "vehicle_type": "Motorcycle", "speed": 70, "lane": 4, "timestamp": "2026-08-25 11:05:09"}
+{"vehicle_id": 5618, "road": "CMC", "vehicle_type": "Truck", "speed": 47, "lane": 2, "timestamp": "2026-08-25 11:05:11"}
+{"vehicle_id": 7032, "road": "Megenagna", "vehicle_type": "Motorcycle", "speed": 74, "lane": 3, "timestamp": "2026-08-25 11:05:13"}
