@@ -2,12 +2,6 @@ Real-Time Traffic Data Pipeline (Kafka → HDFS)
 
 A streaming data pipeline that simulates real-time traffic data, publishes it to Apache Kafka, and uses a consumer to batch records and upload them to Hadoop HDFS for storage and later analysis.
 
-PROJECT STRUCTURE
-.
-├── producer.py        # Kafka producer that generates synthetic traffic data
-├── consumer.py        # Kafka consumer that batches records and uploads to HDFS
-├── requirements.txt   # Python dependencies
-└── README.md          # This file
 
 ARCHITECTURE
 Producer (producer.py) --> Kafka topic "traffic" --> Consumer (consumer.py, batch=20) --> HDFS /traffic/
